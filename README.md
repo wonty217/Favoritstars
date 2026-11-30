@@ -1,0 +1,2 @@
+# Favoritstars
+Залетай 
